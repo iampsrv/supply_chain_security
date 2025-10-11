@@ -26,7 +26,7 @@ jobs:
         syft docker.io/kodekloud/webapp-color:latest -o spdx-json > spdx.json
 
     - name: Upload SBOM Artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v3
       with:
-        name: sbom-report
+        name: spx
         path: spdx.json
