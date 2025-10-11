@@ -28,5 +28,5 @@ jobs:
     - name: Upload SBOM Artifact
       uses: actions/upload-artifact@v4
       with:
-        name: spdx
-        path: /root/spdx.json
+        name: spdx.json
+        path: spdx.json
